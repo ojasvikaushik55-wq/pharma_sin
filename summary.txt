@@ -1,0 +1,16 @@
+STRUCTURAL ESTIMATION SUMMARY
+================================
+True parameters used to simulate data:
+  Strict regime: F0=6.0, delta=0.35, gamma=0.08, sigma=1.0
+  Reform regime: F0=3.5, delta=0.35, gamma=0.08, sigma=1.0
+
+MLE estimates recovered from simulated entry counts only (n_m, S_m, x_m):
+  Strict regime estimate: {'F0_hat': np.float64(5.957104632491433), 'delta_hat': np.float64(0.376982987281462), 'gamma_hat': np.float64(-0.25558990001381554), 'sigma_hat': 1.0, 'converged': True, 'nll': np.float64(90.60694640384251)}
+  Reform regime estimate: {'F0_hat': np.float64(3.6745723506264687), 'delta_hat': np.float64(0.24201910452723016), 'gamma_hat': np.float64(-0.12572913148247697), 'sigma_hat': 1.0, 'converged': True, 'nll': np.float64(190.57651645786476)}
+
+Entry thresholds S(n), n=1..5:
+  Strict:  [np.float64(0.96), np.float64(2.28), np.float64(4.28), np.float64(7.04), np.float64(10.64)]
+  Reform:  [np.float64(0.59), np.float64(1.46), np.float64(2.82), np.float64(4.76), np.float64(7.35)]
+
+Government's optimal licensing stringency (Stackelberg leader problem):
+  tau* = 0.208  (0 = fully liberalised Jan-Aushadhi-style, 1 = current strict PCI norms)
